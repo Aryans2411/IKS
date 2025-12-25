@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pyswisseph
+numpy
+pandas
+pytz
+streamlit
